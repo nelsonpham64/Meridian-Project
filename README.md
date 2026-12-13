@@ -16,6 +16,12 @@ For example, a leader could use the growth card to spot the **21.82% decline fro
 
 ![Meridian Tableau dashboard showing net revenue, monthly trends, and sales by region and product](dashboard/meridian-dashboard-preview.png)
 
+### Interactive example: Hinges
+
+![Dashboard filtered to Hinges, showing updated KPIs, regional trends, and product performance](dashboard/meridian-dashboard-hinges.png)
+
+Selecting **Hinges** updates the KPIs and charts across the dashboard. With all regions still selected, September net revenue was **up 0.37%** from August for Hinges, while overall net revenue was **down 21.82%**. That difference gives leadership a reason to look at individual categories when investigating the overall decline.
+
 ## What the analysis does
 
 1. **Prepare the data.** Standardize regional sales records and exchange-rate data in Power Query.
