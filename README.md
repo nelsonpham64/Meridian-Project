@@ -12,6 +12,8 @@ I designed and built the [interactive Tableau dashboard](dashboard/Meridian%20Da
 
 For example, a leader could use the growth card to spot the **21.82% decline from August to September 2026**, then use the regional trends and product views to investigate where the decline was concentrated. The heatmap also shows that **Drawer Slide 18in** generated **$11,373.60 in APAC** and **$6,705.42 in the EU** over the reporting period. That difference gives leadership a specific question to pursue: could distribution, promotion, or demand explain the gap?
 
+[Open the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/nelson.pham1144/viz/Meridian_Recovery_UNTESTED/Dashboard1)
+
 ### Dashboard preview
 
 ![Meridian Tableau dashboard showing net revenue, monthly trends, and sales by region and product](dashboard/meridian-dashboard-preview.png)
