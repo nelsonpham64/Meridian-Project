@@ -2,6 +2,10 @@
 
 An ACCT 404 capstone that reconciles sales from three regional systems for Meridian Fixtures International. The project combines US, EU, and APAC sales for January–September 2026 into a common reporting measure: **net sales in USD, excluding VAT and sales tax**.
 
+## My contribution
+
+I worked on the [Tableau dashboard](dashboard/Meridian%20Dashboard.twbx) for this team capstone. The dashboard presents the team’s reconciled sales results. The Power Query workbook, Python analysis, and leadership summary are included to show the broader project.
+
 ## What the analysis does
 
 1. **Prepare the data.** Standardize regional sales records and exchange-rate data in Power Query.
