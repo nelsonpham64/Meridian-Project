@@ -6,6 +6,10 @@ An ACCT 404 capstone that reconciles sales from three regional systems for Merid
 
 I worked on the [Tableau dashboard](dashboard/Meridian%20Dashboard.twbx) for this team capstone. The dashboard presents the team’s reconciled sales results. The Power Query workbook, Python analysis, and leadership summary are included to show the broader project.
 
+### Dashboard preview
+
+![Meridian Tableau dashboard showing net revenue, monthly trends, and sales by region and product](dashboard/meridian-dashboard-preview.png)
+
 ## What the analysis does
 
 1. **Prepare the data.** Standardize regional sales records and exchange-rate data in Power Query.
