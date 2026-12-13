@@ -4,7 +4,13 @@ An ACCT 404 capstone that reconciles sales from three regional systems for Merid
 
 ## My contribution
 
-I worked on the [Tableau dashboard](dashboard/Meridian%20Dashboard.twbx) for this team capstone. The dashboard presents the team’s reconciled sales results. The Power Query workbook, Python analysis, and leadership summary are included to show the broader project.
+I designed and built the [interactive Tableau dashboard](dashboard/Meridian%20Dashboard.twbx) for our ACCT 404 team capstone. My teammates handled the upstream data preparation and reconciliation. I used the team's cleaned sales data to build a leadership view for assessing regional performance and deciding where to investigate growth opportunities.
+
+- **Monitor performance.** KPI cards show net revenue, month-over-month growth, the top region, and the top product. A comparison-month selector lets users change the month shown in the growth card.
+- **Explore regional trends.** Filters for category, region, product, and period let users narrow their analysis. The monthly trend chart and regional revenue comparison show how each market performs over time and how much it contributes overall.
+- **Investigate product opportunities.** The top-five product chart and product-by-region heatmap let users compare which products lead overall and where the same product sells more or less across markets.
+
+For example, a leader could use the growth card to spot the **21.82% decline from August to September 2026**, then use the regional trends and product views to investigate where the decline was concentrated. The heatmap also shows that **Drawer Slide 18in** generated **$11,373.60 in APAC** and **$6,705.42 in the EU** over the reporting period. That difference gives leadership a specific question to pursue: could distribution, promotion, or demand explain the gap?
 
 ### Dashboard preview
 
